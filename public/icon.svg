@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0F172A"/>
+  <rect x="36" y="36" width="440" height="440" rx="72" fill="none" stroke="#D97706" stroke-width="14" stroke-opacity="0.4"/>
+  <path d="M170 330c0-38 24-70 60-82l26-8 26 8c36 12 60 44 60 82v24H170v-24z" fill="#D97706"/>
+  <circle cx="256" cy="186" r="56" fill="none" stroke="#F8FAFC" stroke-width="26"/>
+  <path d="M256 106v28M256 238v28M176 186h28M308 186h28M199 129l20 20M293 223l20 20M313 129l-20 20M219 223l-20 20" stroke="#F8FAFC" stroke-width="20" stroke-linecap="round"/>
+  <text x="256" y="424" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-weight="800" font-size="52" letter-spacing="4">SG AUTO</text>
+</svg>

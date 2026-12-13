@@ -1,0 +1,6 @@
+{
+  "name": "Shree Ganesh Auto Garage",
+  "description": "Complete garage management, POS billing, barcode stock, job cards, khata, and accounting PWA for Shree Ganesh Auto Garage.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
