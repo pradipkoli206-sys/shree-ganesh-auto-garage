@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: 20
       - name: Install dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
       - name: Build app for GitHub Pages
         run: npm run build -- --base=/shree-ganesh-auto-garage/
       - name: Upload artifact
